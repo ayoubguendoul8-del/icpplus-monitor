@@ -6,10 +6,10 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-05T22:30:14+00:00",
+      "last_check": "2026-12-05T23:17:09+00:00",
       "logs": [
-        "[22:29:14] Opening ICPPLUS home page...",
-        "[22:30:14] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.002\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x56da0984908a <unknown>\n#1 0x56da0903c935 <unknown>\n#2 0x56da0902c6dd <unknown>\n#3 0x56da0902c44e <unknown>\n#4 0x56da0902aa2c <unknown>\n#5 0x56da0902afaf <unknown>\n#6 0x56da090365e6 <unknown>\n#7 0x56da09047830 <unknown>\n#8 0x56da0904d66b <unknown>\n#9 0x56da0902b8c7 <unknown>\n#10 0x56da0902b5e8 <unknown>\n#11 0x56da090476f3 <unknown>\n#12 0x56da090ba33d <unknown>\n#13 0x56da09074c27 <unknown>\n#14 0x56da09073f3e <unknown>\n#15 0x56da09074a11 <unknown>\n#16 0x56da0980aa3c <unknown>\n#17 0x56da0980927b <unknown>\n#18 0x56da097f3f25 <unknown>\n#19 0x56da09809eaa <unknown>\n#20 0x56da097dc3e9 <unknown>\n#21 0x56da09832758 <unknown>\n#22 0x56da098328f5 <unknown>\n#23 0x56da09847922 <unknown>\n#24 0x7881494abdeb <unknown>\n#25 0x78814953f4dc <unknown>\n"
+        "[23:16:09] Opening ICPPLUS home page...",
+        "[23:17:09] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x57286fe8908a <unknown>\n#1 0x57286f67c935 <unknown>\n#2 0x57286f66c6dd <unknown>\n#3 0x57286f66c44e <unknown>\n#4 0x57286f66aa2c <unknown>\n#5 0x57286f66afaf <unknown>\n#6 0x57286f6765e6 <unknown>\n#7 0x57286f687830 <unknown>\n#8 0x57286f68d66b <unknown>\n#9 0x57286f66b8c7 <unknown>\n#10 0x57286f66b5e8 <unknown>\n#11 0x57286f6876f3 <unknown>\n#12 0x57286f6fa33d <unknown>\n#13 0x57286f6b4c27 <unknown>\n#14 0x57286f6b3f3e <unknown>\n#15 0x57286f6b4a11 <unknown>\n#16 0x57286fe4aa3c <unknown>\n#17 0x57286fe4927b <unknown>\n#18 0x57286fe33f25 <unknown>\n#19 0x57286fe49eaa <unknown>\n#20 0x57286fe1c3e9 <unknown>\n#21 0x57286fe72758 <unknown>\n#22 0x57286fe728f5 <unknown>\n#23 0x57286fe87922 <unknown>\n#24 0x7da8d9aabdeb <unknown>\n#25 0x7da8d9b3f4dc <unknown>\n"
       ]
     },
     "client2": {
@@ -18,12 +18,12 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-05T22:31:16+00:00",
+      "last_check": "2026-12-05T23:18:12+00:00",
       "logs": [
-        "[22:30:16] Opening ICPPLUS home page...",
-        "[22:31:16] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.002\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x57ecc6a8308a <unknown>\n#1 0x57ecc6276935 <unknown>\n#2 0x57ecc62666dd <unknown>\n#3 0x57ecc626644e <unknown>\n#4 0x57ecc6264a2c <unknown>\n#5 0x57ecc6264faf <unknown>\n#6 0x57ecc62705e6 <unknown>\n#7 0x57ecc6281830 <unknown>\n#8 0x57ecc628766b <unknown>\n#9 0x57ecc62658c7 <unknown>\n#10 0x57ecc62655e8 <unknown>\n#11 0x57ecc62816f3 <unknown>\n#12 0x57ecc62f433d <unknown>\n#13 0x57ecc62aec27 <unknown>\n#14 0x57ecc62adf3e <unknown>\n#15 0x57ecc62aea11 <unknown>\n#16 0x57ecc6a44a3c <unknown>\n#17 0x57ecc6a4327b <unknown>\n#18 0x57ecc6a2df25 <unknown>\n#19 0x57ecc6a43eaa <unknown>\n#20 0x57ecc6a163e9 <unknown>\n#21 0x57ecc6a6c758 <unknown>\n#22 0x57ecc6a6c8f5 <unknown>\n#23 0x57ecc6a81922 <unknown>\n#24 0x7e04096abdeb <unknown>\n#25 0x7e040973f4dc <unknown>\n"
+        "[23:17:12] Opening ICPPLUS home page...",
+        "[23:18:12] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.002\n  (Session info: chrome=158.0.8127.88)\nStacktrace:\n#0 0x59277916d08a <unknown>\n#1 0x592778960935 <unknown>\n#2 0x5927789506dd <unknown>\n#3 0x59277895044e <unknown>\n#4 0x59277894ea2c <unknown>\n#5 0x59277894efaf <unknown>\n#6 0x59277895a5e6 <unknown>\n#7 0x59277896b830 <unknown>\n#8 0x59277897166b <unknown>\n#9 0x59277894f8c7 <unknown>\n#10 0x59277894f5e8 <unknown>\n#11 0x59277896b6f3 <unknown>\n#12 0x5927789de33d <unknown>\n#13 0x592778998c27 <unknown>\n#14 0x592778997f3e <unknown>\n#15 0x592778998a11 <unknown>\n#16 0x59277912ea3c <unknown>\n#17 0x59277912d27b <unknown>\n#18 0x592779117f25 <unknown>\n#19 0x59277912deaa <unknown>\n#20 0x5927791003e9 <unknown>\n#21 0x592779156758 <unknown>\n#22 0x5927791568f5 <unknown>\n#23 0x59277916b922 <unknown>\n#24 0x76b9eb8abdeb <unknown>\n#25 0x76b9eb93f4dc <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-05T22:31:19+00:00"
+  "last_run": "2026-12-05T23:18:14+00:00"
 }
